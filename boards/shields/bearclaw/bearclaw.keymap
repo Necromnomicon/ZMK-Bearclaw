@@ -93,7 +93,7 @@
                 &kp N1 &kp N2 &kp N3 &kp N4 &kp N5                                 &kp N6    &kp N7 &kp N8    &kp N9   &kp N0
         &kp TAB &kp B  &kp L  &kp D  &kp W  &kp Z &kp C_VOL_UP           &kp PG_UP &kp APOS  &kp F  &kp O     &kp U    &kp J      &kp BACKSPACE 
         &kp ESC &kp N  &kp R  &kp T  &kp S  &kp G &kp C_VOL_DN           &kp PG_DN &kp Y     &kp H  &kp A     &kp E    &kp I      &kp SEMI 
-        &repeat_key &kp Q &kp X  &kp M  &kp C  &kp V &kp EQUAL           &kp MINUS &kp K     &kp P  &kp COMMA &kp DOT  &kp SLASH  &kp ENTER
+        &key_repeat &kp Q &kp X  &kp M  &kp C  &kp V &kp EQUAL           &kp MINUS &kp K     &kp P  &kp COMMA &kp DOT  &kp SLASH  &kp ENTER
                        &sk LGUI &sk LALT                                                               &sk LALT  &sk LGUI
                                      &sk LCTRL &sl NAVI &sk LSHIFT         &lt SYMB SPACE  &sl NUMB  &sk LCTRL
       >;
@@ -162,7 +162,7 @@
         &none    &kp LSHIFT &kp A  &kp S  &kp D  &kp F &kp G           &none  &kp H  &kp J  &kp K  &kp L       &kp ENTER  &none
         &kp LALT &kp LCTRL  &kp Z  &kp X  &kp C  &kp V &kp B           &none  &kp N  &kp M  &kp COMMA  &kp DOT &kp SLASH  &none
                             &kp M  &kp I                                                    &sk LALT &sk LGUI
-                                  &sk LCTRL  &none &kp SPACE        &lt SYMB SPACE  &sl NUMB  &sk LCTRL
+                                  &sk LCTRL  &key_repeat &kp SPACE        &lt SYMB SPACE  &sl NUMB  &sk LCTRL
       >;
 
     };
