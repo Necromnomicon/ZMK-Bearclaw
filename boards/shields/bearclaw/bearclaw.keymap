@@ -162,7 +162,7 @@
         &none    &kp LSHIFT &kp A  &kp S  &kp D  &kp F &kp G           &none  &kp H  &kp J  &kp K  &kp L       &kp ENTER  &none
         &kp LALT &kp LCTRL  &kp Z  &kp X  &kp C  &kp V &kp B           &none  &kp N  &kp M  &kp COMMA  &kp DOT &kp SLASH  &none
                             &kp M  &kp I                                                    &sk LALT &sk LGUI
-                                  &sk LCTRL  &sl GAME_2 &kp SPACE        &lt SYMB SPACE  &sl NUMB  &sk LCTRL
+                                  &sk LCTRL  &none &kp SPACE        &lt SYMB SPACE  &sl NUMB  &sk LCTRL
       >;
 
     };
